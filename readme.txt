@@ -1,6 +1,6 @@
 === Twinpost - Duplicate CPT, Posts & Pages with Bulk Duplicate ===
 Contributors: jahidcse
-Tags: duplicate post, duplicate page, clone, copy, bulk duplicate
+Tags: duplicate post, duplicate page, duplicate cpt, bulk duplicate, clone
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
