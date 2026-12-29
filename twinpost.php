@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Twinpost – Duplicate Posts, Pages & CPTs
  * Description:       Duplicate posts, pages, and custom post types in one click, in bulk, or from the editor — with full control over status, author, date, title, metadata, and terms.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            jahidcse
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TWINPOST_VERSION', '1.0.0' );
+define( 'TWINPOST_VERSION', '1.0.1' );
 define( 'TWINPOST_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-settings.php';
